@@ -1,4 +1,4 @@
-## **FIX Windows tidak muncul di grup ubuntu**
+## **Windows tidak muncul di grup ubuntu**
 
 OK, try running this in a terminal to see if you have os-prober:
 
