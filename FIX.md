@@ -16,3 +16,5 @@ Then try updating Grub again. If it finds Windows, you will see a message in the
 
 `grep menuentry /boot/grub/grub.cfg`
 
+nb: berjalan untuk boot windows 7 yg hilang. windows 7 keatas belum di coba kemungkinan jalan juga.
+
