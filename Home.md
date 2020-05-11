@@ -1,1 +1,1 @@
-Welcome to the catatanku wiki!
+Catatan KecilKu seputar troubleshooting
