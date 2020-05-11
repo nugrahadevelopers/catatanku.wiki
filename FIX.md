@@ -1,18 +1,18 @@
 **FIX Windows tidak muncul di grup ubuntu**
 
-OK, try running this in a terminal to see if you have os-prober:
+> OK, try running this in a terminal to see if you have os-prober:
 
-> sudo os-prober
+> > sudo os-prober
 
-If you get a message saying that it isn't installed:
+> If you get a message saying that it isn't installed:
 
-> sudo apt-get install os-prober
+> > sudo apt-get install os-prober
 
-If it runs, make sure the 30_os-prober file is executable. This is the file that actually looks for Windows when you run "update-grub".
+> If it runs, make sure the 30_os-prober file is executable. This is the file that actually looks for Windows when you run "update-grub".
 
-> sudo chmod +x /etc/grub.d/30_os-prober
+> > sudo chmod +x /etc/grub.d/30_os-prober
 
-Then try updating Grub again. If it finds Windows, you will see a message in the terminal as the command runs. Or after you can see the menu entries without booting by running this:
+> Then try updating Grub again. If it finds Windows, you will see a message in the terminal as the command runs. Or after you can see the menu entries without booting by running this:
 
-> grep menuentry /boot/grub/grub.cfg
+> > grep menuentry /boot/grub/grub.cfg
 
