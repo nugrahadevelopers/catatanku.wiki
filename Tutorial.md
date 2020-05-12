@@ -11,5 +11,12 @@
    `$ sudo apt install mysql-server`
 
 4. Run Security Script <br>
-   `$ sudo mysql_secure_installation
-`
+   `$ sudo mysql_secure_installation`
+
+5. Install PHP via apt <br>
+   `$ sudo apt install php libapache2-mod-php php-mysql`
+<hr>
+
+## **Membuat VirtualHost**
+
+   
