@@ -19,4 +19,23 @@
 
 ## **Membuat VirtualHost**
 
-   
+1. Buat folder di /var/www/ <br>
+   `$ mkdir /var/www/nama_domain`
+
+2. Set Ownership untuk foldernya <br>
+   `$ sudo chown -R $USER:www-data /var/www/nama_domain`
+   `$ sudo chmod -R g+w /var/www/nama_domain`
+
+3. Buat konfigurasi baru pada sites-available
+   `$ sudo nano /etc/apache2/sites-available/nama_domain.conf`
+
+<VirtualHost *:80> <br>
+    ServerName your_domain <br>
+    ServerAlias www.your_domain <br>
+    ServerAdmin webmaster@localhost <br>
+    DocumentRoot /var/www/your_domain <br> 
+    ErrorLog ${APACHE_LOG_DIR}/error.log <br>
+    CustomLog ${APACHE_LOG_DIR}/access.log combined <br>
+</VirtualHost>
+
+
