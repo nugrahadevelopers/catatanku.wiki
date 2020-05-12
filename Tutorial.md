@@ -29,13 +29,28 @@
 3. Buat konfigurasi baru pada sites-available
    `$ sudo nano /etc/apache2/sites-available/nama_domain.conf`
 
-<VirtualHost *:80> <br>
-    ServerName your_domain <br>
-    ServerAlias www.your_domain <br>
-    ServerAdmin webmaster@localhost <br>
-    DocumentRoot /var/www/your_domain <br> 
-    ErrorLog ${APACHE_LOG_DIR}/error.log <br>
-    CustomLog ${APACHE_LOG_DIR}/access.log combined <br>
-</VirtualHost>
+`<VirtualHost *:80> <br>`
+    `ServerName your_domain <br>`
+    `ServerAlias www.your_domain <br>`
+    `ServerAdmin webmaster@localhost <br>`
+    `DocumentRoot /var/www/your_domain <br> `
+    `ErrorLog ${APACHE_LOG_DIR}/error.log <br>`
+    `CustomLog ${APACHE_LOG_DIR}/access.log combined <br>`
+`</VirtualHost>`
 
+4. Enable VirtualHost <br>
+   `$ sudo a2ensite nama_domain`
 
+5. Disable default VirtualHost <br>
+   `$ sudo a2dissite 000-default`
+
+6. Reload Apache <br>
+   `$ sudo systemctl reload apache2`
+<hr>
+
+## **Set DirectoryIndex**
+
+1. edit file /etc/apache2/mods-enabled/dir.conf <br>
+   `$ sudo nano /etc/apache2/mods-enabled/dir.conf`
+
+2. pindahkan index.php paling depan
