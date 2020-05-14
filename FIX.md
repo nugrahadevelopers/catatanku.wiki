@@ -17,4 +17,12 @@ Then try updating Grub again. If it finds Windows, you will see a message in the
 `grep menuentry /boot/grub/grub.cfg`
 
 nb: berjalan untuk boot windows 7 yg hilang. windows 7 keatas belum di coba kemungkinan jalan juga.
+<hr>
 
+## **Docker ubuntu 20.04 focal repo error**
+Untuk sementara repo pake bionic karena belum ada release resmi untuk 20.04/focal <br>
+`$ sudo add-apt-repository \` <br>
+   `"deb [arch=amd64] https://download.docker.com/linux/ubuntu \` <br>
+   `bionic \` <br>
+   `stable"`
+<hr>
