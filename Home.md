@@ -2,6 +2,7 @@
 
 **FIXing**
 * Fix boot windows tidak muncul di grup ubuntu : [klik](https://github.com/nugrahadevelopers/catatanku/wiki/FIX#windows-tidak-muncul-di-grup-ubuntu)
+* Docker ubuntu 20.04 focal repo error : [klik](https://github.com/nugrahadevelopers/catatanku/wiki/FIX#docker-ubuntu-2004-focal-repo-error)
 
 **Tutorial**
 * Install Linux, Apache, MySQL, PHP (LAMP) stack on Ubuntu 20.04 : [klik](https://github.com/nugrahadevelopers/catatanku/wiki/Tutorial#install-linux-apache-mysql-php-lamp-stack-on-ubuntu-2004)
