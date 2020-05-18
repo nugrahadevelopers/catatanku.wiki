@@ -35,7 +35,7 @@ Ok, I did that and it works:
 
 And paste
 
-`export PATH=~/.composer/vendor/bin:$PATH`
+`export PATH=~/.composer/vendor/bin:$PATH` <br>
 POP OS 20.04 <br>
 `export PATH=~/.config/composer/vendor/bin:$PATH`
 
