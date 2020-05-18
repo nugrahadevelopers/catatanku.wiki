@@ -23,7 +23,7 @@
    `$ mkdir /var/www/nama_domain`
 
 2. Set Ownership untuk foldernya <br>
-   `$ sudo chown -R $USER:www-data /var/www/nama_domain`
+   `$ sudo chown -R $USER:www-data /var/www/nama_domain` <br>
    `$ sudo chmod -R g+w /var/www/nama_domain`
 
 3. Buat konfigurasi baru pada sites-available
