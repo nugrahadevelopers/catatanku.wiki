@@ -26,3 +26,20 @@ Untuk sementara repo pake bionic karena belum ada release resmi untuk 20.04/foca
    `bionic \` <br>
    `stable"`
 <hr>
+
+## **Laravel new command not found**
+
+Ok, I did that and it works:
+
+`nano ~/.bash_profile` 
+
+And paste
+
+`export PATH=~/.composer/vendor/bin:$PATH`
+
+do `source ~/.bash_profile` and enjoy ;)
+
+Important: If you want to know the difference between bash_profile and bashrc please check this link
+
+Note: For Ubuntu 16.04 running laravel 5.1, the path is: ~/.config/composer/vendor/bin
+<hr>
