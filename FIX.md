@@ -36,6 +36,8 @@ Ok, I did that and it works:
 And paste
 
 `export PATH=~/.composer/vendor/bin:$PATH`
+POP OS 20.04 <br>
+`export PATH=~/.config/composer/vendor/bin:$PATH`
 
 do `source ~/.bash_profile` and enjoy ;)
 
