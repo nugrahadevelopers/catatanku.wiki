@@ -56,13 +56,15 @@
 2. pindahkan index.php paling depan
 
 3. Reload Apache2
+<hr>
 
 ## **Rule .htaccess untuk redirect ke folder tertentu**
 
-RewriteCond %{HTTP_HOST} ^(www.)?example.com$
-RewriteCond %{REQUEST_URI} !^/subdirectory/
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^(.*)$ /subdirectory/$1
-RewriteCond %{HTTP_HOST} ^(www.)?example.com$
-RewriteRule ^(/)?$ subdirectory/index.html [L]
+RewriteCond %{HTTP_HOST} ^(www.)?example.com$<br>
+RewriteCond %{REQUEST_URI} !^/subdirectory/<br>
+RewriteCond %{REQUEST_FILENAME} !-f<br>
+RewriteCond %{REQUEST_FILENAME} !-d<br>
+RewriteRule ^(.*)$ /subdirectory/$1<br>
+RewriteCond %{HTTP_HOST} ^(www.)?example.com$<br>
+RewriteRule ^(/)?$ subdirectory/index.html [L]<br>
+<hr>
